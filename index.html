@@ -5,38 +5,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MT's Apps</title>
 <style>
-  :root { --bg: #f6efe6; --fg: #2b2420; --muted: #7a6d63; --accent: #c2410c; }
+  :root { --bg: #f6efe6; --fg: #2b2420; --muted: #7a6d63; --accent: #c2410c; --card: #fffaf4; }
   body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, system-ui, sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
-  h1 { color: var(--accent); font-size: 1.8em; margin-bottom: 0; }
-  h2 { color: var(--accent); margin-top: 2em; font-size: 1.15em; }
+  h1 { color: var(--accent); font-size: 1.8em; margin: 0 0 0.2em; }
+  h2 { font-size: 1.15em; margin: 0 0 0.3em; }
   a { color: var(--accent); }
   .muted { color: var(--muted); }
-  ul { padding-left: 1.2em; }
+  hr { border: 0; border-top: 1px solid #e4d8cc; margin: 40px 0; }
+  .cards { display: grid; gap: 12px; margin: 1.2em 0 1.6em; }
+  .card { background: var(--card); border: 1px solid #e4d8cc; border-radius: 12px; padding: 16px 18px; }
+  .card p { margin: 0.3em 0 0; }
 </style>
 </head>
 <body>
 <main>
 <p class="muted"><a href="#fr">Français</a> · <a href="#en">English</a></p>
+
 <section id="fr" lang="fr">
 <h1>MT's Apps</h1>
 <p>Jeux pour iPhone, faits par Michael Trudu.</p>
-<h2>Jeux</h2>
-<ul>
-<li><strong>Ant Atlas</strong> — puzzle de logique en pixel art. <a href="https://mtrudu.github.io/antatlas-support/">Confidentialité et support</a></li>
-<li><strong>TicTrack</strong> — compteur de jours. <a href="https://mtrudu.github.io/tictrack-support/">Confidentialité et support</a></li>
-</ul>
+<div class="cards">
+<article class="card">
+<h2>Army of Ashes</h2>
+<p>Rogue-lite pixel art.</p>
+<p><a href="https://apps.apple.com/app/id6830872179">App Store</a> · <a href="/army-of-ashes/privacy/">Confidentialité</a></p>
+</article>
+<article class="card">
+<h2>Ant Atlas</h2>
+<p>Puzzle de logique en pixel art.</p>
+<p><a href="https://mtrudu.github.io/antatlas-support/">Confidentialité et support</a></p>
+</article>
+<article class="card">
+<h2>TicTrack</h2>
+<p>Compteur de jours.</p>
+<p><a href="https://mtrudu.github.io/tictrack-support/">Confidentialité et support</a></p>
+</article>
+</div>
 <p>Contact : <a href="mailto:trudu.michael@gmail.com">trudu.michael@gmail.com</a></p>
 </section>
+
 <hr>
+
 <section id="en" lang="en">
 <h1>MT's Apps</h1>
 <p>iPhone games by Michael Trudu.</p>
-<h2>Games</h2>
-<ul>
-<li><strong>Ant Atlas</strong> — a pixel-art logic puzzle. <a href="https://mtrudu.github.io/antatlas-support/">Privacy and support</a></li>
-<li><strong>TicTrack</strong> — a day counter. <a href="https://mtrudu.github.io/tictrack-support/">Privacy and support</a></li>
-</ul>
+<div class="cards">
+<article class="card">
+<h2>Army of Ashes</h2>
+<p>A pixel-art survivors roguelite.</p>
+<p><a href="https://apps.apple.com/app/id6830872179">App Store</a> · <a href="/army-of-ashes/privacy/">Privacy policy</a></p>
+</article>
+<article class="card">
+<h2>Ant Atlas</h2>
+<p>A pixel-art logic puzzle.</p>
+<p><a href="https://mtrudu.github.io/antatlas-support/">Privacy and support</a></p>
+</article>
+<article class="card">
+<h2>TicTrack</h2>
+<p>A day counter.</p>
+<p><a href="https://mtrudu.github.io/tictrack-support/">Privacy and support</a></p>
+</article>
+</div>
 <p>Contact: <a href="mailto:trudu.michael@gmail.com">trudu.michael@gmail.com</a></p>
 </section>
 </main>
